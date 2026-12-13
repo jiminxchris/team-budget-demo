@@ -11,8 +11,8 @@
 | 5 | 수정(`update`) | 시험 환경 + 화면 | 바뀐 칸만 이력에 기록 | | ☑ |
 | 6 | 삭제(`remove`) | 시험 환경 + 화면 | 상태만 '삭제', 집행률에서 제외 | | ☑ |
 | 7 | 변경이력·예산 초과 경고 | 시험 환경 | 이력 행 수 = 변경 횟수, 초과 경고 | | ☑ |
-| 8 | Apps Script 배포 (clasp) | `clasp push` → `clasp deploy` | 웹앱 주소 발급 | clasp login, API 켜기, 첫 권한 승인 | ☐ |
-| 9 | GitHub Pages 공개 | 웹앱 주소를 `docs/config.js`에 넣고 push | Pages 주소에서 조회·등록·수정·삭제 성공 | 저장소 만들기, Pages 켜기 | ☐ |
+| 8 | Apps Script 배포 (clasp) | `clasp push` → `clasp deploy` | 웹앱 주소 발급 | clasp login, API 켜기, 첫 권한 승인 | ☑ |
+| 9 | GitHub Pages 공개 | 웹앱 주소를 `docs/config.js`에 넣고 push | Pages 주소에서 조회·등록·수정·삭제 성공 | 저장소 만들기, Pages 켜기 | ☑ |
 
 ## 구조
 

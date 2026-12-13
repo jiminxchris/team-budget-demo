@@ -6,14 +6,17 @@
 
 - 완료: 1~7단계 코드 작성. `node test/run_tests.js` 통과 36 / 실패 0. 로컬 서버(HTTP)에서 meta·create·list·update·remove 동작 확인
 - 남은 확인: 브라우저 화면 클릭 확인(사람)
+- 완료: 8단계 clasp 배포, 9단계 GitHub Pages 공개 (2026-12-13)
 - 진행 중: 없음
-- 다음 할 일: 8단계 Apps Script 배포(사람이 clasp login 필요) → 9단계 GitHub Pages 공개
+- 다음 할 일: 공개 주소에서 브라우저로 등록·수정·삭제 눌러보기(사람)
 
 ## 2. 지금 동작하는 명령·주소
 
 - 백엔드 시험: `node test/run_tests.js`
 - 화면 시험(구글 없이): `node test/dev_server.js` → http://localhost:8787
-- 실제 웹앱 주소: (배포 후 기록)
+- 실제 웹앱 주소: `docs/config.js`의 API_URL (배포 ID v1, 코드 수정 시 같은 ID로 갱신)
+- 공개 화면: https://jiminxchris.github.io/team-budget-demo/
+- 실제 시트 시험(2026-12-13): 조회 30건·합계 15,588,000원, 등록 EXP-0031 → 수정 → 삭제 성공, CORS 허용 확인
 
 ## 3. 발견한 문제
 
@@ -28,5 +31,6 @@
 | 언제 | 결정 | 이유 |
 |---|---|---|
 | 2026-12-13 | 로그인 없이 '모든 사용자' 배포 | 프로젝트 2의 학습 범위. 보안 한계는 prd 7절에 명시 |
+| 2026-12-13 | clasp create 후 appsscript.json 원본으로 복구 | clasp가 기본값(뉴욕 시간대, 웹앱 설정 없음)으로 덮어씀 |
 | 2026-12-13 | 삭제는 상태값만 변경 | 실수 복구와 이력 추적 |
 | 2026-12-13 | 일자를 글자로 저장 | 시트의 날짜 자동 변환·시간대 문제 회피 |
