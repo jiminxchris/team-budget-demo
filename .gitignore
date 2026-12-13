@@ -1,0 +1,4 @@
+# 로그인 토큰·비밀 값은 저장소에 올리지 않는다
+.clasprc.json
+.env
+node_modules/
